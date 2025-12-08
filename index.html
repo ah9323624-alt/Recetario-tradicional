@@ -1,0 +1,231 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+  <title>Reseña del Recetario</title>
+  <style>
+    :root{
+      --bg:#f7f3e9;
+      --card:#fff7ec;
+      --muted:#5a473a;
+      --accent:#8b3a1a;
+      --accent2:#c26c3c;
+    }
+
+    body{
+      font-family: 'Georgia', serif;
+      margin:0;
+      background:var(--bg);
+      color:#2e1c0e;
+    }
+
+    /* MENÚ SUPERIOR */
+    header{
+      background:var(--accent);
+      color:white;
+      padding:0;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      box-shadow:0 2px 10px rgba(0,0,0,0.25);
+    }
+
+    .top-menu{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:20px 30px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .top-menu h1{
+      margin:0;
+      font-size:26px;
+      font-weight:700;
+      letter-spacing:1px;
+    }
+
+    nav.topnav a{
+      color:white;
+      text-decoration:none;
+      margin-left:22px;
+      font-size:16px;
+      padding:6px 10px;
+      border-radius:6px;
+    }
+
+    nav.topnav a:hover{
+      background:var(--accent2);
+    }
+
+    .container{
+      max-width:1100px;
+      margin:24px auto;
+      padding:0 18px;
+    }
+
+    h2,h3,h4{
+      color:var(--accent);
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(50,32,20,0.15);
+      padding:18px;
+      border:1px solid #e0d3c2;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:20px;
+    }
+
+    .toc{
+      position:sticky;
+      top:100px;
+      background:var(--card);
+      padding:18px;
+      border-radius:12px;
+    }
+
+    .toc h4{
+      margin-top:0;
+    }
+
+    .toc nav a{
+      display:block;
+      padding:6px 4px;
+      color:var(--accent);
+      text-decoration:none;
+      border-radius:4px;
+      font-weight:600;
+    }
+
+    .toc nav a:hover{
+      background:#f2e1c8;
+    }
+
+    .img-wrap{
+      width:100%;height:220px;border-radius:8px;overflow:hidden;background:#eee;
+      display:flex;align-items:center;justify-content:center;
+      border:2px solid #d3b89a;
+    }
+
+    .gallery img{
+      width:calc(33% - 6px);
+      border-radius:8px;
+      border:2px solid #d2b08c;
+    }
+
+    footer{
+      margin:40px 0;padding:18px;text-align:center;color:var(--muted);font-size:13px;
+    }
+    .hero {
+      width: 100%;
+      height: 300px;
+      background-image: url('portada-fondo-1.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      margin-top:60px;
+    }
+</style>
+</head>
+<body>
+  <header>
+    <div class="top-menu">
+      <h1>Uk'uxbitaj aj Yokot'anob</h1>
+     <nav class="topnav">
+   <a href="bebidas.html">Kache u yute ni k’uxbitajob</a>
+   <a href="recetas.html">Kache u yute ni buk’ibajob</a>
+   <a href="glosario.html">Luke machawi</a>
+</nav>
+
+    </div>
+  </header>
+
+  <div class="hero"></div>
+
+  <main class="container">
+    <div class="grid">
+      <div>
+        <article class="card">
+          <section id="intro">
+            <h2>Uk'uxbitaj aj Yokot'anob</h2>
+        
+            <h3>La gastronomía de los Yokot'anob</h3>
+
+            <div class="recipe">
+              <h4></h4>
+              <div class="img-wrap"><img src="imagen pincipal-2.jpeg" alt="Introducción"></div>
+              <p>Uts ajneket tan jimba sitiu web da, jimbajka aja pojlen u k'enan saborob, de ye'ejob tradicionalob, 
+                buk'ibajob' i che'chi ump'e ni glosariu tan kɨ kɨjila indigena aj yokot'anob, tɨ mukte tan ni sabana. </p>
+            </div>
+
+            <div class="recipe">
+              <h4></h4>
+              <div class="img-wrap"><img src="imagen pincipal-2.jpeg" alt="Ingredientes"></div>
+              <p>Bienvenido a este sitio web, en donde encontrarás una diversidad de sabores, 
+                desde comidas tradicionales, bebidas y un apartado de glosario de nuestra zona yokot'an, 
+                Villa Tamulté de las Sabanas.</p>
+            </div>
+
+            <div class="recipe">
+              <h4></h4>
+              <div class="glossary">
+                <strong></strong>
+                <ul>
+                  <li><em></em> 
+                  <li><em></em> 
+                </ul>
+              </div>
+            </div>
+
+            <div class="recipe">
+              <h4></h4>
+              <div class="gallery">
+                <img src="imagen-grupal.jpeg" alt="Plato 3">
+              </div>
+            </div>
+
+          </section>
+
+        </article>
+
+        <article class="card" style="margin-top:18px">
+          <h3>Nuestro proposito</h3>
+          <ol>
+            <p>"Jimba resetariu da a uti ka nunk'in k'ajti' kak ni saborob culinariu tan kɨ t'anla tɨ yokot'anla <p>
+            <p>jintuba ya'anonla kɨ chenla comparti ka' kɨ herenciala gastronomica i kultural".</p>
+          </ol>
+        </article>
+
+        <article class="card" style="margin-top:18px">
+            <ol>
+            <p>"Este Recetario ha sido realizado con la finalidad de preservar nuestro sabor culinario en nuestra lengua</p>
+            <p>materna, las cuales queremos compartir como parte de nuestra herencia gastronómica y cultural".</p>
+          </ol>
+        </article>
+
+
+      </div>
+
+      
+    </div>
+
+    
+  </main>
+
+  <script>
+    function switchLang(lang){
+      document.getElementById('content-es').style.display = (lang==='es')?'block':'none';
+      document.getElementById('content-native').style.display = (lang==='native')?'block':'none';
+    }
+  </script>
+</body>
+</html>
